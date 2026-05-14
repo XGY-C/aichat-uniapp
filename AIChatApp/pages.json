@@ -1,0 +1,68 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue",
+      "^ChatItem-(.*)": "@/components/ChatItem/$1.vue",
+      "^MessageInput-(.*)": "@/components/MessageInput/$1.vue",
+      "^ModelSelector-(.*)": "@/components/ModelSelector/$1.vue",
+      "^CodeBlock-(.*)": "@/components/CodeBlock/$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "AI Chat Pro",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/history/history",
+      "style": {
+        "navigationBarTitleText": "历史对话",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "AI Chat Pro",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#007AFF",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/images/chat.png",
+        "selectedIconPath": "static/images/chat-active.png",
+        "text": "对话"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "iconPath": "static/images/history.png",
+        "selectedIconPath": "static/images/history-active.png",
+        "text": "历史"
+      },
+      {
+        "pagePath": "pages/settings/settings",
+        "iconPath": "static/images/settings.png",
+        "selectedIconPath": "static/images/settings-active.png",
+        "text": "设置"
+      }
+    ]
+  }
+}
